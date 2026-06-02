@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameHub Solidario</title>
+    <link rel="stylesheet" href="./CSS/styles.css">
+
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="logo">GameHub <span>Solidario</span></div>
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+        <nav class="nav-menu" id="nav-menu">
+            <a href="#portada">Inicio</a>
+            <a href="#mision">Misión</a>
+            <a href="#torneos">Torneos</a>
+            <a href="#reglas">Reglamento</a>
+            <a href="#ranking">Ranking</a>
+            <a href="#testimonios">Testimonios</a>
+            <a href="#galeria">Galería</a>
+        </nav>
+    </header>
+
+    <section id="portada" class="portada">
+        <h1>GameHub Solidario</h1>
+        <p>Torneos de FIFA para ayudar a quienes más lo necesitan.</p>
+        <button class="btn">Participar</button>
+    </section>
+
+    <section id="mision" class="mision">
+        <h2>Nuestra Misión</h2>
+        <p>
+            GameHub Solidario organiza torneos de FIFA para recaudar donaciones que
+            se destinan a comedores comunitarios y ONG locales. Usamos el gaming
+            como herramienta para generar impacto real.
+        </p>
+    </section>
+
+    <section id="objetivos" class="text-center my-5">
+        <h2 class="mb-4">Objetivos</h2>
+        <p>
+            Nuestro objetivo principal es ofrecer una plataforma intuitiva y accesible para la gestión de torneos,
+            permitiendo a los usuarios administrar campañas, participantes y resultados de manera sencilla.
+        </p>
+        <p>
+            También buscamos optimizar la experiencia del administrador mediante herramientas claras y eficientes,
+            fomentando la organización y el control de cada torneo.
+        </p>
+    </section>
+
+    <section id="torneos" class="torneos">
+        <h2>Torneos en Curso</h2>
+        <div class="torneo-card">
+            <h3>Copa Verano FIFA 2025</h3>
+            <p>Inscripciones abiertas hasta el 15 de Enero.</p>
+            <p>Premio: Trofeo + accesorios gaming.</p>
+            <a href="quierocolaborar.html" class="btn-colaborar">Quiero colaborar</a>
+        </div>
+        <div class="torneo-card">
+            <h3>League of Legends – Torneo Guardianes del Sur</h3>
+            <p>Fase de grupos del 10 al 25 de Febrero.</p>
+            <p>Premio: 30.000 RP + periféricos Redragon.</p>
+            <a href="quierocolaborar.html" class="btn-colaborar">Quiero colaborar</a>
+        </div>
+
+        <div class="torneo-card">
+            <h3>Rocket League – Desafío Aéreo 2025</h3>
+            <p>Clasificatorias abiertas hasta el 5 de Marzo.</p>
+            <p>Premio: $250.000 + cascos HyperX.</p>
+            <a href="quierocolaborar.html" class="btn-colaborar">Quiero colaborar</a>
+        </div>
+    </section>
+
+    <section id="reglas" class="reglas">
+        <h2>Reglamento Oficial</h2>
+        <ul>
+            <li>Partidos al mejor de 3.</li>
+            <li>Plataforma: PC / PS5 / Xbox Series.</li>
+            <li>Respetar horarios establecidos.</li>
+            <li>Comportamiento deportivo obligatorio.</li>
+        </ul>
+    </section>
+
+    <section id="ranking" class="ranking">
+        <h2>Ranking General</h2>
+        <table>
+            <tr>
+                <th>Jugador</th>
+                <th>Puntos</th>
+            </tr>
+            <tr>
+                <td>Leo</td>
+                <td>120</td>
+            </tr>
+            <tr>
+                <td>Nico</td>
+                <td>95</td>
+            </tr>
+            <tr>
+                <td>Fede</td>
+                <td>80</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="testimonios" class="testimonios">
+        <h2>Testimonios</h2>
+        <p class="losTestimonios">
+            "Participar en GameHub fue increíble. Ayudar jugando es lo mejor que
+            existe." – Zidane
+        </p>
+        <p class="losTestimonios">
+            "El torneo estuvo súper organizado, y logramos juntar más de 200 kg de
+            alimentos." – David Beckam
+        </p>
+    </section>
+
+    <section id="galeria" class="galeria">
+        <h2>Galería</h2>
+        <div class="imagenes">
+            <img src="./MULTIMEDIA/photo.jpg" alt="Torneo FIFA">
+            <img src="./MULTIMEDIA/jugadores.avif" alt="Jugadores">
+            <img src="./MULTIMEDIA/donaciones.webp" alt="Entrega de donaciones">
+        </div>
+    </section>
+
+    <section id="login" class="login">
+        <h2>Acceso Administrador</h2>
+        <form id="loginForm">
+            <input type="text" id="user" placeholder="Usuario" required>
+            <input type="password" id="pass" placeholder="Contraseña" required>
+            <button type="submit">Ingresar</button>
+        </form>
+        <p id="Mensaje" class="error"></p>
+    </section>
+
+    <footer class="footer">
+        <p>Mauricio Leandro Pajon Lopez | Comision 1 | 44642407</p>
+    </footer>
+    <script src="./JS/scripts.js"></script>
+</body>
+
+</html>

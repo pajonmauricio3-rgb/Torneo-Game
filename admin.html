@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Admin - GameHub Solidario</title>
+    <link rel="stylesheet" href="./CSS/admin.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="logo">GameHub <span>Solidario</span></div>
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+        <nav class="nav-menu" id="nav-menu">
+            <a href="file:///C:/UNAHUR/Taller%20de%20lenguajes%20de%20Marcado%20y%20Programas%20Web/Mis%20paginas%20web/2do%20PARCIAL/44642407/index.html#portada">Inicio</a>
+            <a href="file:///C:/UNAHUR/Taller%20de%20lenguajes%20de%20Marcado%20y%20Programas%20Web/Mis%20paginas%20web/2do%20PARCIAL/44642407/index.html#mision">Misión</a>
+            <a href="file:///C:/UNAHUR/Taller%20de%20lenguajes%20de%20Marcado%20y%20Programas%20Web/Mis%20paginas%20web/2do%20PARCIAL/44642407/index.html#torneos">Torneos</a>
+            <a href="file:///C:/UNAHUR/Taller%20de%20lenguajes%20de%20Marcado%20y%20Programas%20Web/Mis%20paginas%20web/2do%20PARCIAL/44642407/index.html#reglas">Reglamento</a>
+            <a href="file:///C:/UNAHUR/Taller%20de%20lenguajes%20de%20Marcado%20y%20Programas%20Web/Mis%20paginas%20web/2do%20PARCIAL/44642407/index.html#ranking">Ranking</a>
+            <a href="file:///C:/UNAHUR/Taller%20de%20lenguajes%20de%20Marcado%20y%20Programas%20Web/Mis%20paginas%20web/2do%20PARCIAL/44642407/index.html#testimonios">Testimonios</a>
+            <a href="file:///C:/UNAHUR/Taller%20de%20lenguajes%20de%20Marcado%20y%20Programas%20Web/Mis%20paginas%20web/2do%20PARCIAL/44642407/index.html#galeria">Galería</a>
+        </nav>
+    </header>
+
+    <section class="saludo">
+        <h2 id="saludoUsuario"></h2>
+    </section>
+
+    <div class="tarjetas-container">
+
+        <div class="tarjeta borde-verde">
+            <h3>Alta de Torneo/Campaña</h3>
+            <p>Formulario para crear un nuevo evento.</p>
+            <button>Crear Nuevo</button>
+        </div>
+
+        <div class="tarjeta borde-celeste">
+            <h3>Modificación de Datos</h3>
+            <p>Editar reglas, premios, enlaces o PDFs del reglamento.</p>
+            <button>Editar Torneo</button>
+        </div>
+
+        <div class="tarjeta borde-rojo">
+            <h3>Baja de Torneo/Campaña</h3>
+            <p>Quitar un evento del listado público.</p>
+            <button>Eliminar</button>
+        </div>
+
+    </div>
+
+    <section id="listado" class="seccion">
+        <h2>Torneos Creados</h2>
+        <div id="contenedorTorneos"></div>
+    </section>
+
+    <section id="video" class="seccion">
+        <h2>Transmisión / Video Ejemplo</h2>
+        <video width="100%" controls>
+            <source src="./MULTIMEDIA/video.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <div class="volver">
+        <a href="index.html">Volver al Home</a>
+    </div>
+
+    <footer class="footer">
+        <p>Mauricio Leandro Pajon Lopez | Comision 1 | 44642407</p>
+    </footer>
+
+    <script src="./JS/admin.js"></script>
+</body>
+
+</html>
